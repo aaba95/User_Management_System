@@ -1,0 +1,14 @@
+Hii {fname} {lname}
+
+<br/>
+<br/>
+
+Welcome to CJC , Please Find Your Password below.<br/>
+
+<br/>
+
+Password : {password} <br/>
+
+Thanks & Regards ,</br>
+
+CJC. <br/>
